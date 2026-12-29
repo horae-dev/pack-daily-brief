@@ -14,7 +14,6 @@ Closes #<issue>
 - [ ] CI green: the **CI OK** check (lockfile, lint, types, tests, golden cases, gitleaks)
 - [ ] `uv run pre-commit run --all-files` passes locally
 - [ ] Golden cases synthetic (no personal data, no secret); a model's recording re-recorded with `horae eval --live --record`, a hand-written one refreshed with `scripts/sync_recordings.py`, and the diff reviewed
-- [ ] Commits carry `Graft-Agent`, `Graft-Model` and `Graft-Task` trailers
 
 ## For the maintainer to judge
 
